@@ -11,7 +11,7 @@
 
 2. ### ChatComponents
 > ChatComponents.js
-* * ChatSideNav
+* ChatSideNav
 * MainChatInterface
 
 
