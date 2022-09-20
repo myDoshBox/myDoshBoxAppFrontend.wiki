@@ -3,7 +3,7 @@
 * “Components” is a folder in src, 1 - 9 are “subfolders” in “Components”. 
 * Highlighted text with ".js" are files
 * The lists beneath the highlighted texts are components inside the ".js" files they are under.
-* * File names are done using pascal case
+* File names are done using pascal case
 
 
 1. ### FooterComponent.js
@@ -11,7 +11,7 @@
 
 2. ### ChatComponents
 > ChatComponents.js
-* ChatSideNav
+**  ChatSideNav
 * MainChatInterface
 
 
