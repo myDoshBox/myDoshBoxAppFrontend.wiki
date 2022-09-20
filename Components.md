@@ -1,9 +1,9 @@
 ## Instructions for File and Folder Naming Convention and Structure 
 
-“Components” is a folder in src, 1 - 9 are “subfolders” in “Components”. 
-Highlighted text with ".js" are files
-The lists beneath the highlighted texts are components inside the ".js" files they are under.
-File names are done using pascal case
+* “Components” is a folder in src, 1 - 9 are “subfolders” in “Components”. 
+* Highlighted text with ".js" are files
+* The lists beneath the highlighted texts are components inside the ".js" files they are under.
+* * File names are done using pascal case
 
 
 1. ### FooterComponent.js
