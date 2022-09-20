@@ -1,9 +1,10 @@
-## Instructions for Folder Naming Convention Structure 
+## Instructions for File and Folder Naming Convention and Structure 
 
-“Components” is a folder in src, 1 - 9 are “subfolders” in “Components”. When contents are not beneath an underline, they are files. When they are beneath underlined words, those underlined words are further subfolders beneath the respective numbers 1 - 9 and words underneath them are files. 
+“Components” is a folder in src, 1 - 9 are “subfolders” in “Components”. 
+Highlighted text with ".js" are files
+The lists beneath the highlighted texts are components inside the ".js" files they are under.
+File names are done using pascal case
 
-## Instructions for File Naming Convention
-The file Name will be done using pascal case. You can see the examples from some I have done. What you do is to capitalize each words and join them together.
 
 1. ### FooterComponent.js
 
