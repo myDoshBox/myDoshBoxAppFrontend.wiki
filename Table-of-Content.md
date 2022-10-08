@@ -26,10 +26,39 @@ NavbarComponents
 
 CompletedNotification
 
-NavbarComponents
+Top Navbar
 
-User Sidenav Nav bar component 
+Sidenav Nav bar component 
 
-NotificationComponents
+Form component 
+
+Issues complaint form
+
+
+Contact form
+
+Transaction form
+
+Button component
+
+Navigation and view button
+
+Edit button
+
+Conflict button
+
+Other button
+
+Card component
+
+About us cards
+
+Info cards
+
+Update info cards
+
+
+
+
 
  
