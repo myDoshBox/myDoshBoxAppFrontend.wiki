@@ -1,1 +1,2 @@
+[Desktop View Prototype](https://www.figma.com/proto/nwHT1rdInHwEtQ4mzpLxCt/MyDoshBox?page-id=1%3A2&node-id=131%3A177&viewport=304%2C430%2C0.02&scaling=scale-down&starting-point-node-id=131%3A177&show-proto-sidebar=1)
 [Mobile View Prototype](https://www.figma.com/proto/nwHT1rdInHwEtQ4mzpLxCt/MyDoshBox?page-id=1%3A3&node-id=511%3A2667&viewport=362%2C264%2C0.02&scaling=scale-down&starting-point-node-id=511%3A2667&show-proto-sidebar=1)
