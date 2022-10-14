@@ -1,0 +1,1 @@
+[Mobile View Prototype](https://www.figma.com/proto/nwHT1rdInHwEtQ4mzpLxCt/MyDoshBox?page-id=1%3A3&node-id=511%3A2667&viewport=362%2C264%2C0.02&scaling=scale-down&starting-point-node-id=511%3A2667&show-proto-sidebar=1)
