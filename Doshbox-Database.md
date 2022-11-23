@@ -69,6 +69,8 @@ Foreign Key - fk
     * service_price - DECIMAL
     * date_added - TIMESTAMP
 
+
+# PLEASE ADD UNIQUE AND NOT NULL FIELDS
 9. ### transaction_table
 10. ### transaction_categories_table
 11. ### dispute_table
