@@ -65,7 +65,7 @@ Foreign Key - fk
     * service_name - VARCHAR(70)
     * service_description - VARCHAR(200)
     * service_img - BLOB
-    * service_timeline - FLOAT
+    * service_timeline - VARCHAR(15)
     * service_price - DECIMAL
     * date_added - TIMESTAMP
 
