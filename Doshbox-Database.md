@@ -19,28 +19,56 @@ Foreign Key - fk
     * date_joined - TIMESTAMP
 
 3. ### organization_users_table
-    * organization_user_id (pk)
-    * user_category_id (fk)
-    * organization_name
-    * organization_email
-    * organization_password
-    * organization_phone_num
-    * date_joined
+    * organization_user_id - INT(pk)
+    * organization_name - VARCHAR(70)
+    * organization_email - VARCHAR(50)
+    * organization_password - VARCHAR(20)
+    * organization_phone_num - VARCHAR(20)
+    * date_joined - TIMESTAMP
 
 4. ### address_table
-    * address_id (pk)
-    * individual_user_id (fk)
-    * organization_user_id (fk)
-    * street_num
-    * street_name
-    * city
-    * state
-    * zip_code
+    * address_id - INT(pk)
+    * individual_user_id - INT(fk)
+    * organization_user_id - INT(fk)
+    * street_num - VARCHAR(5)
+    * street_name - VARCHAR(70)
+    * city - VARCHAR(70)
+    * state - VARCHAR(70)
+    * zip_code - VARCHAR(10)
 
-5. ### product_table
-6. ### product_categories_table
-7. ### service_table
-8. ### service_categories_table
+5. ### product_categories_table
+    * product_category_id - INT(pk)
+    * product_category - VARCHAR(60)
+
+6. ### product_table
+    * product_id - INT(pk)
+    * product_category_id - INT(fk)
+    * individual_user_id - INT(fk)
+    * organization_user_id - INT(fk)
+    * product_name - VARCHAR(70)
+    * product_description - VARCHAR(200)
+    * product_img - BLOB
+    * product_quantity - FLOAT
+    * product_price - DECIMAL
+    * date_added - TIMESTAMP
+
+
+7. ### service_categories_table
+    * service_category_id - INT(pk)
+    * service_category - VARCHAR(70)
+
+8. ### service_table
+    * service_id - INT(pk)
+    * service_category_id - INT(fk)
+    * individual_user_id - INT(fk)
+    * organization_user_id - INT(fk)
+    * service_name - VARCHAR(70)
+    * service_description - VARCHAR(200)
+    * service_img - BLOB
+    * service_timeline - FLOAT
+    * service_price - DECIMAL
+    * date_added - TIMESTAMP
+
 9. ### transaction_table
 10. ### transaction_categories_table
 11. ### dispute_table
