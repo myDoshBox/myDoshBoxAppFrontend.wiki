@@ -1,7 +1,26 @@
 # List of Tables
+Primary Key - pk
+Foreign Key - fk
 
 1. ### user_categories_table
+    * user_category_id (1, 2, 3, 4, 5)
+    * user_categories (Admin, Customer Care, Neutrals, Organization, Individual User)
+
 2. ### individual_users_table
+    * individual_user_id (pk)
+    * user_category_id (fk)
+    * first_name
+    * middle_name
+    * last_name
+    * user_email
+    * user_password
+    * user_name
+    * user_phone_num
+    * date_joined
+
+
+
+
 3. ### organization_users_table
 4. ### address_table
 5. ### product_table
