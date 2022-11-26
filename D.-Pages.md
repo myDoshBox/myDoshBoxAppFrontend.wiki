@@ -1,10 +1,36 @@
-SIGN IN PAGE
-SIGN UP PAGE
-HOMEPAGE PAGE
-ABOUT PAGE
-CONTACT US PAGE
-FAQS PAGE
-PRICING PAGE
+# Description of The Pages Structure
+Pages will be described and classified based on the different user journeys. There include:
+
+1. General Pages
+
+2. Authentication/Onboarding Pages
+
+3. User Pages
+   - Individual/Organization Pages
+   - Admin Pages
+   - Neutral Pages
+
+3. Transaction Pages
+   a. Buyer's Transaction Pages
+   b. Seller's Transaction Pages
+
+4. Dispute Pages
+
+5. Contest Pages
+
+4. Neutrals Pages
+   
+
+## 1. General Pages
+- HOMEPAGE PAGE
+- ABOUT PAGE
+- CONTACT US PAGE
+- PRICING PAGE
+- FAQS PAGE
+
+## 2. Onboarding/Authentication Journey
+- SIGN IN PAGE
+- SIGN UP PAGE
 
 CHAT PAGE
 NOTIFICATIONS PAGE
