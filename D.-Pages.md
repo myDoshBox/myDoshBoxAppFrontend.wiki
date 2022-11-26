@@ -1,6 +1,4 @@
-# Description of The Pages Structure
-Pages will be described and classified based on the different user journeys. There include:
-
+# Overview of The Pages Structure
 1. General Pages
 
 2. Authentication/Onboarding Pages
@@ -19,7 +17,7 @@ Pages will be described and classified based on the different user journeys. The
 
 5. Dispute Pages
 
-5. Contest Pages
+6. Contest Pages
    
 
 ## 1. General Pages
@@ -93,7 +91,7 @@ Pages will be described and classified based on the different user journeys. The
 
   - NEUTRALS  VIEW TRANSACTION
 
-4. Escrow Pages
+## 4. Escrow Pages
 - BUYER ESCROW INITIATION FORM
 - SELLER ESCROW INITIATION FORM
 - LEGAL DOCUMENTS FOR ESCROW INITIATION
@@ -103,24 +101,24 @@ Pages will be described and classified based on the different user journeys. The
 - DELIVER GOODS PAGE
 
 
-5. Dispute Pages
+## 5. Dispute Pages
 - INITIATE DISPUTE FORM
 - GENERATED TICKET 
 - SELLERS COMPLAINT NOTIFICATION PAGE
 - SELLERS RESOLVE CONFLICT NOTIFICATION PAGE 
 
-6. Contest Pages
+## 6. Contest Pages
 - SELLERS CONTEST FORM PAGE
 - SELLERS GENERATED CONTEST TICKET
 - COMPLAINT CONTEST NOTIFICATION PAGE
 
-7. Resolution Pages
+## 7. Resolution Pages
 - BUYER RETURN GOODS NOTIFICATION 1
 - BUYER RETURN GOODS NOTIFICATION 2
 - NEUTRALS INVOLVEMENT NOTIFICATION PAGE
 - NEUTRALS RESOLVE CONFLICT
 - NEUTRALS DECISION NOTIFICATION PAGE 
 
-8. Other Pages
-CHAT PAGE
-NOTIFICATIONS PAGE
+## 8. Other Pages
+- CHAT PAGE
+- NOTIFICATIONS PAGE
